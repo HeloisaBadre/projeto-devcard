@@ -78,7 +78,7 @@ export default function Cadastro() {
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
       <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
-        <Text style={styles.titulo}>Cadastro</Text>
+        <Text style={styles.titulo}>Criar cartão</Text>
         <Text style={styles.subtitulo}>Preencha seus dados de dev</Text>
 
         <Text style={styles.label}>Nome completo</Text>
